@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Submissions — MainCrafts Technology</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav">
+    <a href="index.html" class="brand">
+      <span class="brand-mark">MC</span>
+      MainCrafts
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="nav-link">Home</a></li>
+      <li><a href="index.html#features" class="nav-link">Features</a></li>
+      <li class="has-dropdown">
+        <a href="#" class="nav-link">Services ▾</a>
+        <ul class="dropdown-menu">
+          <li><a href="dashboard.html">Task Manager Dashboard</a></li>
+          <li><a href="contact.html">Contact Form Builder</a></li>
+          <li><a href="submissions.html">Submissions Log</a></li>
+          <li><a href="about.html">Web Development</a></li>
+        </ul>
+      </li>
+      <li><a href="about.html" class="nav-link">About</a></li>
+      <li><a href="contact.html" class="nav-link">Contact</a></li>
+    </ul>
+    <a href="contact.html" class="nav-cta">Get Started</a>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+</header>
+
+<main>
+
+  <section class="hero" style="padding-bottom:20px;">
+    <div class="hero-inner">
+      <p class="eyebrow">Stored locally in your browser</p>
+      <h1>All <span class="grad">Submissions</span></h1>
+      <p class="lead">Every message sent through the contact form is saved to LocalStorage and listed here.</p>
+    </div>
+  </section>
+
+  <section style="padding-top:10px;">
+    <div class="container" style="max-width:760px;">
+
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:20px;flex-wrap:wrap;gap:10px;">
+        <p style="margin:0;color:var(--text-faint);font-size:0.9rem;" id="countLabel">Loading…</p>
+        <button class="btn btn-danger" id="clearBtn" type="button">Clear All</button>
+      </div>
+
+      <div id="submissionList"></div>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <ul class="footer-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="dashboard.html">Dashboard</a></li>
+      <li><a href="#">Privacy Policy</a></li>
+      <li><a href="#">Terms</a></li>
+    </ul>
+    <p class="footer-copy">© 2025 MainCrafts Technology. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/submissions.js"></script>
+</body>
+</html>

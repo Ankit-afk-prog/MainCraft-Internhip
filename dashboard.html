@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Task Manager Dashboard — MainCrafts Technology</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav">
+    <a href="index.html" class="brand">
+      <span class="brand-mark">MC</span>
+      MainCrafts
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="nav-link">Home</a></li>
+      <li><a href="index.html#features" class="nav-link">Features</a></li>
+      <li class="has-dropdown">
+        <a href="#" class="nav-link">Services ▾</a>
+        <ul class="dropdown-menu">
+          <li><a href="dashboard.html">Task Manager Dashboard</a></li>
+          <li><a href="contact.html">Contact Form Builder</a></li>
+          <li><a href="submissions.html">Submissions Log</a></li>
+          <li><a href="about.html">Web Development</a></li>
+        </ul>
+      </li>
+      <li><a href="about.html" class="nav-link">About</a></li>
+      <li><a href="contact.html" class="nav-link">Contact</a></li>
+    </ul>
+    <a href="contact.html" class="nav-cta">Get Started</a>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+</header>
+
+<main>
+
+  <section class="hero" style="padding-bottom:20px;">
+    <div class="hero-inner">
+      <p class="eyebrow">Frontend-only CRUD</p>
+      <h1>Task Manager <span class="grad">Dashboard</span></h1>
+      <p class="lead">Add, edit, complete, delete, and search tasks. Everything persists in LocalStorage, so your list survives a refresh.</p>
+    </div>
+  </section>
+
+  <section style="padding-top:10px;">
+    <div class="container" style="max-width:760px;">
+
+      <div class="dashboard-shell">
+
+        <div class="dashboard-toolbar">
+          <div class="add-row">
+            <input type="text" id="taskInput" placeholder="Enter a task, e.g. Finish assignment" />
+            <button class="btn btn-primary" id="addTaskBtn" type="button">Add Task</button>
+          </div>
+        </div>
+
+        <div class="dashboard-toolbar">
+          <div class="filter-row">
+            <input type="search" id="searchBox" placeholder="Search tasks…" />
+            <select id="filterSelect">
+              <option value="all">All tasks</option>
+              <option value="pending">Pending only</option>
+              <option value="completed">Completed only</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="dashboard-stats">
+          <div class="stat">Total: <b id="statTotal">0</b></div>
+          <div class="stat">Pending: <b id="statPending">0</b></div>
+          <div class="stat">Completed: <b id="statCompleted">0</b></div>
+        </div>
+
+        <ul class="task-list" id="taskList"></ul>
+
+        <div class="empty-state" id="emptyState" style="display:none;margin-top:16px;">
+          No tasks match. Add one above, or clear your search.
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <ul class="footer-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="dashboard.html">Dashboard</a></li>
+      <li><a href="#">Privacy Policy</a></li>
+      <li><a href="#">Terms</a></li>
+    </ul>
+    <p class="footer-copy">© 2025 MainCrafts Technology. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/dashboard.js"></script>
+</body>
+</html>

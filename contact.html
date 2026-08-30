@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — MainCrafts Technology</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav">
+    <a href="index.html" class="brand">
+      <span class="brand-mark">MC</span>
+      MainCrafts
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="nav-link">Home</a></li>
+      <li><a href="index.html#features" class="nav-link">Features</a></li>
+      <li class="has-dropdown">
+        <a href="#" class="nav-link">Services ▾</a>
+        <ul class="dropdown-menu">
+          <li><a href="dashboard.html">Task Manager Dashboard</a></li>
+          <li><a href="contact.html">Contact Form Builder</a></li>
+          <li><a href="submissions.html">Submissions Log</a></li>
+          <li><a href="about.html">Web Development</a></li>
+        </ul>
+      </li>
+      <li><a href="about.html" class="nav-link">About</a></li>
+      <li><a href="contact.html" class="nav-link">Contact</a></li>
+    </ul>
+    <a href="contact.html" class="nav-cta">Get Started</a>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+</header>
+
+<main>
+
+  <section class="hero" style="padding-bottom:20px;">
+    <div class="hero-inner">
+      <p class="eyebrow">Get in touch</p>
+      <h1>Let's build something <span class="grad">smart</span></h1>
+      <p class="lead">Fill in the form below. Your message is validated in the browser and saved locally — no server required.</p>
+    </div>
+  </section>
+
+  <section style="padding-top:10px;">
+    <div class="container">
+
+      <form class="form-card" id="contactForm" name="contactForm" novalidate>
+        <div class="field" id="nameField">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Enter your name">
+          <p class="hint">Please enter your name.</p>
+        </div>
+
+        <div class="field" id="emailField">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="Enter your email">
+          <p class="hint">Please enter a valid email address.</p>
+        </div>
+
+        <div class="field" id="messageField">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" placeholder="Enter your message"></textarea>
+          <p class="hint">Please enter a message.</p>
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">Send Message</button>
+
+        <div class="form-msg" id="formMsg"></div>
+      </form>
+
+      <p class="text-center mt-lg" style="color:var(--text-faint);font-size:0.9rem;">
+        Submitted before? <a href="submissions.html" style="color:var(--accent-2);">View all submissions →</a>
+      </p>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <ul class="footer-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="dashboard.html">Dashboard</a></li>
+      <li><a href="#">Privacy Policy</a></li>
+      <li><a href="#">Terms</a></li>
+    </ul>
+    <p class="footer-copy">© 2025 MainCrafts Technology. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/contact.js"></script>
+</body>
+</html>
